@@ -1,13 +1,4 @@
 {
-  "vyshnevsky": [
-    {
-      "title": "Я вступив в ВНТУ(Aponchik Trap Remix)",
-      "image": "/я вступив в внту 1.png",
-      "link": "https://youtu.be/EJVz0N2S4-c?si=zM0tm-3S_a7rLQF2"
-    }
-  ],
-  "boom_video": "https://youtu.be/cpk2AJbbzBc",
-  "clips_playlist": "https://www.youtube.com/playlist?list=PLdoT7I-YV5k0gzjDLQBHqnJzX4pMFTnzN",
   "sections": [
     {
       "type": "video_button",
@@ -122,6 +113,11 @@
           "item_image": "далі буде(обложка).png",
           "item_title": "Далі буде",
           "item_link": "https://social.tunecore.com/linkShare?linkid=7-YQ2pb5FbOGPjWtrhfl9Q"
+        },
+        {
+          "item_title": "Сотні моментів",
+          "item_image": "сотні-моментів.png",
+          "item_link": "https://social.tunecore.com/linkShare?linkid=oSoQ1YAaVIuMZkWIneUUTg"
         }
       ],
       "title": "Музика KoHaN"
@@ -248,5 +244,14 @@
         }
       ]
     }
-  ]
+  ],
+  "vyshnevsky": [
+    {
+      "title": "Я вступив в ВНТУ(Aponchik Trap Remix)",
+      "image": "/я вступив в внту 1.png",
+      "link": "https://youtu.be/EJVz0N2S4-c?si=zM0tm-3S_a7rLQF2"
+    }
+  ],
+  "boom_video": "https://youtu.be/cpk2AJbbzBc",
+  "clips_playlist": "https://www.youtube.com/playlist?list=PLdoT7I-YV5k0gzjDLQBHqnJzX4pMFTnzN"
 }
